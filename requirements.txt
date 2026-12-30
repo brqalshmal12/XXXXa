@@ -1,0 +1,13 @@
+pyTelegramBotAPI
+flask
+qrcode[pil]
+requests
+yt-dlp
+phonenumbers
+dnspython
+edge-tts
+deep-translator
+Pillow
+pytesseract
+gtts
+truecallerpy
