@@ -45,9 +45,9 @@ from phonenumbers import geocoder, carrier, timezone
 from PIL import Image, ImageFilter
 
 # ========== الإعدادات ==========
-TOKEN = "9173155965:AAF-QDP8auAixGOQ-TXQydB7cUd_p1EPQhs"
+TOKEN = "9084962712:AAEH9jRYY5etjazLmJ1Tg1iCNwn7WuMi0ug"
 OWNER_ID = [8682857339, 9111241008 ]
-OWNER_USERNAME = "@P_C_XB"
+OWNER_USERNAME = "HHHHH"
 OWNER_USERNAME_2 = "@moody_yy"
 OWNER_USERNAMES = [OWNER_USERNAME, OWNER_USERNAME_2]
 BOT_USERNAME = "@OpeningDark_bot"
